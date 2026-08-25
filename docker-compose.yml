@@ -1,0 +1,42 @@
+version: '3'
+
+services:
+  frontend:
+    build: .
+    ports:
+      - "3000:80"
+
+      # version: '3'
+
+# services:
+#   # 1. خدمة قاعدة البيانات (Database)
+#   db:
+#     image: postgres:15 # سحب نسخة جاهزة من قاعدة بيانات بوستغرس
+#     environment:
+#       POSTGRES_USER: manar_user
+#       POSTGRES_PASSWORD: my_password
+#       POSTGRES_DB: company_db
+#     ports:
+#       - "5432:5432" # المنفذ الافتراضي للداتا بيس
+
+#   # 2. خدمة الباك إند (Back-End API)
+#   backend:
+#     build: ./backend-folder # اذهب لمجلد الباك إند وابنِ الحاوية من الـ Dockerfile هناك
+#     ports:
+#       - "5000:5000" # تشغيل سيرفر الباك إند على منفذ 5000
+#     environment:
+#       DB_HOST: db # الدوكر ذكي، بمجرد كتابة اسم الخدمة "db" سيتصل بها تلقائياً
+#       DB_USER: manar_user
+#       DB_PASSWORD: my_password
+#     depends_on:
+#       - db # نرد للدوكر: لا تشغل الباك إند إلا بعد أن تشتغل الداتا بيس أولاً
+
+#   # 3. خدمة الفرونت إند (Front-End) - مشروعكِ!
+#   frontend:
+#     build: ./frontend-folder # اذهب لمجلد الـ React وابنِ الحاوية من الـ Dockerfile تبعك
+#     ports:
+#       - "3000:80" # المنفذ اللي جربتيه وشفتي الموقع عليه
+#     environment:
+#       - REACT_APP_API_URL=http://localhost:5000 # نربط كود الـ React بالباك إند مباشرة
+#     depends_on:
+#       - backend # لا تشغل الفرونت إند إلا بعد تشغيل الباك إند لضمان سحب البيانات

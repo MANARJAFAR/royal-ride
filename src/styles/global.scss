@@ -1,0 +1,58 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+#home {
+    margin-top: -52px;
+    padding-top: 0;
+}
+
+.hero-body {
+    padding-top: 5rem;
+}
+
+body {
+    padding-top: 52px;
+    font-family: var(--font-primary);
+    background-color: var(--bg-dark);
+    color: var(--text);
+}
+
+#contact a,
+.contact-info a,
+footer a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-block;
+    /* 🌟 سحر: عشان يرضى الرابط يزحف ويتحرك! */
+    transition: var(--transition);
+}
+
+/* حركة الزحف الذهبية عند تمرير الماوس */
+#contact a:hover,
+.contact-info a:hover,
+footer a:hover {
+    color: var(--gold) !important;
+    transform: translateX(8px);
+    /* بزحف لليمين بنعومة */
+}
+
+/* --- 2️⃣ أزرار وروابط السوشيال ميديا الفخمة --- */
+.social-links a {
+    color: var(--text-muted);
+    font-size: 1.3rem;
+    display: inline-block;
+    /* 🌟 سحر: عشان تقبل النطّة أو التكبير */
+    transition: var(--transition);
+    margin: 0 10px;
+    /* يعطي فراغات حلوة بين الشعارات */
+}
+
+/* حركة السوشيال ميديا: يقلب ذهبي ويكبر حجمه شوية لفوق */
+.social-links a:hover {
+    color: var(--gold) !important;
+    transform: translateY(-5px) scale(1.1);
+    /* بنط لفوق شوي وبكبر */
+}

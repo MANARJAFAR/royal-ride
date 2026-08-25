@@ -1,0 +1,68 @@
+.cta-banner {
+    background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+    padding: 40px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.cta-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000;
+}
+
+.cta-text h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.cta-text p {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.button.is-gold-cta {
+    background-color: #000;
+    color: #d4af37;
+    border: none;
+    padding: 25px 40px;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.button.is-gold-cta:hover {
+    background-color: #1a1a1a;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .cta-banner {
+        height: 200px;
+    }
+
+    .cta-text h3 {
+        font-size: 1.1rem;
+    }
+
+    .cta-text p {
+        font-size: 0.75rem;
+    }
+
+    .button.is-gold-cta {
+        padding: 10px 5px;
+    }
+}

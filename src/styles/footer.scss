@@ -1,0 +1,82 @@
+footer {
+    background-color: #050505;
+    padding: 60px 0 0;
+    border-top: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+footer .logo {
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    color: var(--text);
+    margin-bottom: 1rem;
+}
+
+footer p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+footer h4 {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+footer ul a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+footer ul a:hover {
+    color: var(--gold);
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-links a {
+    color: var(--text-muted);
+    font-size: 1.3rem;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    color: var(--gold);
+}
+
+#footer ul li a::before {
+    content: "» ";
+    color: var(--gold);
+    font-weight: bold;
+    margin-right: 8px;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(201, 168, 76, 0.1);
+    padding: 1.5rem 0;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.footer-bottom p {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {}

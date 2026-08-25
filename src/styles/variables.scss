@@ -1,0 +1,35 @@
+$bg-dark: #0a0a0a;
+$bg-dark2: #111111;
+$bg-dark3: #1a1a1a;
+$gold: #c9a84c;
+$gold-light: #e8cc7a;
+$text: #f0ece0;
+$text-muted: #8a8070;
+$font-primary: 'Montserrat', sans-serif;
+$font-secondary: 'Playfair Display', serif;
+$transition: all 0.3s ease-in-out;
+
+@mixin btn-base {
+    font-weight: bold;
+    padding: 0.8rem 1.5rem;
+    transition: var(--transition);
+    letter-spacing: 1px;
+    border-radius: 4px;
+}
+
+
+
+
+
+:root {
+    --bg-dark: #0a0a0a;
+    --bg-dark2: #111111;
+    --bg-dark3: #1a1a1a;
+    --gold: #c9a84c;
+    --gold-light: #e8cc7a;
+    --text: #f0ece0;
+    --text-muted: #8a8070;
+    --font-primary: 'Montserrat', sans-serif;
+    --font-secondary: 'Playfair Display', serif;
+    --transition: all 0.3s ease-in-out;
+}

@@ -1,0 +1,19 @@
+#services {
+  padding: 100px 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+#services h3 {
+  font-family: var(--font-secondary);
+  letter-spacing: 1px;
+}
+
+.about-services {
+  background-color: #111;
+}
+
+@media (max-width: 768px) {
+  #services p {
+    padding: 0 20px;
+  }
+}

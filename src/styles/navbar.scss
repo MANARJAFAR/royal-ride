@@ -1,0 +1,73 @@
+@use './variables' as *;
+
+.navbar {
+    position: fixed;
+    background-color: var(--bg-dark);
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: var(--transition);
+    padding: 0.5rem 0;
+}
+
+.logo {
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    color: var(--text);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar-item {
+    color: #ffffff;
+    font-weight: 500;
+    transition: var(--transition);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+}
+
+.navbar-item:hover {
+    color: var(--gold);
+    background-color: transparent;
+}
+
+
+
+.btn-book {
+    @include btn-base;
+    text-transform: uppercase;
+    border: none;
+    color: var(--bg-dark);
+    background-color: var(--gold);
+}
+
+.btn-book:hover {
+    background-color: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(201, 168, 76, 0.3);
+}
+
+@media (max-width: 768px) {
+    .navbar-item {
+        font-size: 1rem;
+    }
+
+    .navbar-menu {
+        background-color: var(--bg-dark);
+    }
+
+    .navbar-menu .navbar-item {
+        color: var(--text);
+    }
+
+    .navbar-menu .navbar-item:hover {
+        color: var(--gold);
+        background-color: transparent;
+    }
+
+    .navbar-burger span {
+        background-color: var(--gold);
+    }
+}
