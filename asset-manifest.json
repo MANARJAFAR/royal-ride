@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/royal-ride/static/css/main.ae3ab511.css",
+    "main.js": "/royal-ride/static/js/main.a41b0202.js",
+    "static/media/about2.jpg": "/royal-ride/static/media/about2.dbc4efd5c2dd375dedb3.jpg",
+    "static/media/car5.jpg": "/royal-ride/static/media/car5.15f60e821bd5a2b78770.jpg",
+    "static/media/contact.jpg": "/royal-ride/static/media/contact.16df08f98804d6f14aaf.jpg",
+    "static/media/about3.jpg": "/royal-ride/static/media/about3.8701eedafbedcd917631.jpg",
+    "static/media/car2.jpg": "/royal-ride/static/media/car2.f25d1e343700ff17de20.jpg",
+    "static/media/hero1.jpg": "/royal-ride/static/media/hero1.d42bdc2da835776d72cb.jpg",
+    "static/media/car6.jpg": "/royal-ride/static/media/car6.5f9a062518bebe2e29d7.jpg",
+    "static/media/about1.jpg": "/royal-ride/static/media/about1.21e0246afccebd42e586.jpg",
+    "static/media/car4.jpg": "/royal-ride/static/media/car4.6e921659a3bb31d7da2c.jpg",
+    "static/media/car1.jpg": "/royal-ride/static/media/car1.e71608689a4452225c5a.jpg",
+    "static/media/car3.jpg": "/royal-ride/static/media/car3.35f5fff47c9d4506b3eb.jpg",
+    "index.html": "/royal-ride/index.html",
+    "main.ae3ab511.css.map": "/royal-ride/static/css/main.ae3ab511.css.map",
+    "main.a41b0202.js.map": "/royal-ride/static/js/main.a41b0202.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae3ab511.css",
+    "static/js/main.a41b0202.js"
+  ]
+}
